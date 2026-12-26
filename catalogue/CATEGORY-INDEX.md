@@ -1,6 +1,6 @@
 # Icon Category Index
 
-The library contains 350 unique IDs across 17 categories. Current status: 44 original production icons integrated, 28 additional standalone SVG artworks created, and 278 icons still planned. New SVG artwork lives in each category folder and never overwrites the original production renderer or brand assets.
+The library contains 350 unique IDs across 17 categories. Current status: 44 original production icons integrated, 50 additional standalone SVG artworks created, and 256 icons still planned. New SVG artwork lives in each category folder and never overwrites the original production renderer or brand assets.
 
 | Category | Folder |
 |---|---|
