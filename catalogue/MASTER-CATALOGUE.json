@@ -1,0 +1,3784 @@
+{
+  "schemaVersion": "2.0.0",
+  "library": "TIKORA Premium 3D Icon Library",
+  "visualSource": "ravaunrichards/Tikora/src/TikoraIcon3D.tsx",
+  "renderer": "src/TikoraIcon3D.tsx",
+  "iconViewBox": "0 0 40 40",
+  "sourceIconCount": 44,
+  "totalRegistered": 307,
+  "implementedCount": 0,
+  "plannedCount": 307,
+  "domains": [
+    {
+      "id": "01-brand-navigation",
+      "title": "Brand & Navigation",
+      "path": "icons/01-brand-navigation"
+    },
+    {
+      "id": "02-profile-social",
+      "title": "Profiles & Social Relationships",
+      "path": "icons/02-profile-social"
+    },
+    {
+      "id": "03-posts-stories-media",
+      "title": "Posts, Stories & Media",
+      "path": "icons/03-posts-stories-media"
+    },
+    {
+      "id": "04-live-streaming",
+      "title": "Live Streaming & Creator Studio",
+      "path": "icons/04-live-streaming"
+    },
+    {
+      "id": "05-gamewave",
+      "title": "GameWave",
+      "path": "icons/05-gamewave"
+    },
+    {
+      "id": "06-meetwave",
+      "title": "MeetWave",
+      "path": "icons/06-meetwave"
+    },
+    {
+      "id": "07-messaging-calls",
+      "title": "Messaging & Calls",
+      "path": "icons/07-messaging-calls"
+    },
+    {
+      "id": "08-notifications-engagement",
+      "title": "Notifications & Engagement",
+      "path": "icons/08-notifications-engagement"
+    },
+    {
+      "id": "09-commerce-payments-wallet",
+      "title": "Commerce, Payments & Wallet",
+      "path": "icons/09-commerce-payments-wallet"
+    },
+    {
+      "id": "10-academy-learning",
+      "title": "Tikora Academy & Learning",
+      "path": "icons/10-academy-learning"
+    },
+    {
+      "id": "11-search-discovery",
+      "title": "Search & Discovery",
+      "path": "icons/11-search-discovery"
+    },
+    {
+      "id": "12-settings-privacy-security",
+      "title": "Settings, Privacy & Security",
+      "path": "icons/12-settings-privacy-security"
+    },
+    {
+      "id": "13-admin-moderation",
+      "title": "Administration & Moderation",
+      "path": "icons/13-admin-moderation"
+    },
+    {
+      "id": "14-devices-connectivity",
+      "title": "Devices & Connectivity",
+      "path": "icons/14-devices-connectivity"
+    },
+    {
+      "id": "15-accessibility",
+      "title": "Accessibility",
+      "path": "icons/15-accessibility"
+    },
+    {
+      "id": "16-system-states",
+      "title": "System States & Feedback",
+      "path": "icons/16-system-states"
+    },
+    {
+      "id": "17-interface-controls",
+      "title": "Interface Controls",
+      "path": "icons/17-interface-controls"
+    }
+  ],
+  "icons": [
+    {
+      "id": "brand-mark",
+      "title": "Brand Mark",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "brand mark",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "explore",
+      "title": "Explore",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "explore",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "menu",
+      "title": "Menu",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "menu",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "back",
+      "title": "Back",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "back",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "forward",
+      "title": "Forward",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "forward",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "close",
+      "title": "Close",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "close",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "add",
+      "title": "Add",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "add",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "remove",
+      "title": "Remove",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "remove",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "edit",
+      "title": "Edit",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "edit",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "copy-link",
+      "title": "Copy Link",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "copy link",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "external-link",
+      "title": "External Link",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "external link",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "dashboard",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "menu-grid",
+      "title": "Menu Grid",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "menu grid",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "compass",
+      "title": "Compass",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "compass",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "category": "01-brand-navigation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "history",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "profile-edit",
+      "title": "Profile Edit",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "profile edit",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "profile-verified",
+      "title": "Profile Verified",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "profile verified",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "profile-private",
+      "title": "Profile Private",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "profile private",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "profile-public",
+      "title": "Profile Public",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "profile public",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "following",
+      "title": "Following",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "following",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "followers",
+      "title": "Followers",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "followers",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "subscribers",
+      "title": "Subscribers",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "subscribers",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "likes",
+      "title": "Likes",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "likes",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "mutual-friends",
+      "title": "Mutual Friends",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "mutual friends",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "block-user",
+      "title": "Block User",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "block user",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "report-user",
+      "title": "Report User",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "report user",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "invite-friend",
+      "title": "Invite Friend",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "invite friend",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "creator-profile",
+      "title": "Creator Profile",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "creator profile",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "account-switch",
+      "title": "Account Switch",
+      "category": "02-profile-social",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "account switch",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "post",
+      "title": "Post",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "post",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "photo",
+      "title": "Photo",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "photo",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "gallery",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "story",
+      "title": "Story",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "story",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "story-view",
+      "title": "Story View",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "story view",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reel",
+      "title": "Reel",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reel",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "short-video",
+      "title": "Short Video",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "short video",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "caption",
+      "title": "Caption",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "caption",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "hashtag",
+      "title": "Hashtag",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "hashtag",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "mention",
+      "title": "Mention",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "mention",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tag",
+      "title": "Tag",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tag",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "music",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "sound",
+      "title": "Sound",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "sound",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "filter",
+      "title": "Filter",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "filter",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "effects",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "crop",
+      "title": "Crop",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "crop",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "trim",
+      "title": "Trim",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "trim",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "rotate",
+      "title": "Rotate",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "rotate",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "download",
+      "title": "Download",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "download",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "upload",
+      "title": "Upload",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "upload",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "media-library",
+      "title": "Media Library",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "media library",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "recording",
+      "title": "Recording",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "recording",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "go-live",
+      "title": "Go Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "go live",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "end-live",
+      "title": "End Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "end live",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "live-badge",
+      "title": "Live Badge",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "live badge",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "live-viewers",
+      "title": "Live Viewers",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "live viewers",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "live-chat",
+      "title": "Live Chat",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "live chat",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "microphone-muted",
+      "title": "Microphone Muted",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "microphone muted",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "camera-on",
+      "title": "Camera On",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "camera on",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "camera-off",
+      "title": "Camera Off",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "camera off",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "screen-share",
+      "title": "Screen Share",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "screen share",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "guest-invite",
+      "title": "Guest Invite",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "guest invite",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "cohost",
+      "title": "Cohost",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "cohost",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "moderator",
+      "title": "Moderator",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "moderator",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "stream-quality",
+      "title": "Stream Quality",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "stream quality",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "broadcast",
+      "title": "Broadcast",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "broadcast",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "record-live",
+      "title": "Record Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "record live",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "replay",
+      "title": "Replay",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "replay",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reaction",
+      "title": "Reaction",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reaction",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "battle",
+      "title": "Battle",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "battle",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "match-power-ups",
+      "title": "Match Power Ups",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "match power ups",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "stream-settings",
+      "title": "Stream Settings",
+      "category": "04-live-streaming",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "stream settings",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "gamewave",
+      "title": "Gamewave",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "gamewave",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-library",
+      "title": "Game Library",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game library",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-controller",
+      "title": "Game Controller",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game controller",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "controller-connect",
+      "title": "Controller Connect",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "controller connect",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "controller-disconnect",
+      "title": "Controller Disconnect",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "controller disconnect",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "keyboard",
+      "title": "Keyboard",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "keyboard",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "mouse",
+      "title": "Mouse",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "mouse",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "joystick",
+      "title": "Joystick",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "joystick",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-capture",
+      "title": "Game Capture",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game capture",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-window",
+      "title": "Game Window",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game window",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-audio",
+      "title": "Game Audio",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game audio",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "voice-chat",
+      "title": "Voice Chat",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "voice chat",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "multiplayer",
+      "title": "Multiplayer",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "multiplayer",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "spectator",
+      "title": "Spectator",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "spectator",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-invite",
+      "title": "Game Invite",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game invite",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "player-slot",
+      "title": "Player Slot",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "player slot",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tournament",
+      "title": "Tournament",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tournament",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "leaderboard",
+      "title": "Leaderboard",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "leaderboard",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "achievement",
+      "title": "Achievement",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "achievement",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-recording",
+      "title": "Game Recording",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game recording",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "game-replay",
+      "title": "Game Replay",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "game replay",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "vr-device",
+      "title": "Vr Device",
+      "category": "05-gamewave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "vr device",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-create",
+      "title": "Meeting Create",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting create",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-join",
+      "title": "Meeting Join",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting join",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-schedule",
+      "title": "Meeting Schedule",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting schedule",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-room",
+      "title": "Meeting Room",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting room",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "participant",
+      "title": "Participant",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "participant",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "participants",
+      "title": "Participants",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "participants",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "raise-hand",
+      "title": "Raise Hand",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "raise hand",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-mute",
+      "title": "Meeting Mute",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting mute",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-camera",
+      "title": "Meeting Camera",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting camera",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-share-screen",
+      "title": "Meeting Share Screen",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting share screen",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-chat",
+      "title": "Meeting Chat",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting chat",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-record",
+      "title": "Meeting Record",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting record",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-layout",
+      "title": "Meeting Layout",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting layout",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-grid",
+      "title": "Meeting Grid",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting grid",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-fullscreen",
+      "title": "Meeting Fullscreen",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting fullscreen",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-lock",
+      "title": "Meeting Lock",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting lock",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-leave",
+      "title": "Meeting Leave",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting leave",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "meeting-end",
+      "title": "Meeting End",
+      "category": "06-meetwave",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "meeting end",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "message",
+      "title": "Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "message",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "send-message",
+      "title": "Send Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "send message",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "direct-message",
+      "title": "Direct Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "direct message",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "group-chat",
+      "title": "Group Chat",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "group chat",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "voice-message",
+      "title": "Voice Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "voice message",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "attachment",
+      "title": "Attachment",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "attachment",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "sticker",
+      "title": "Sticker",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "sticker",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "gif",
+      "title": "Gif",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "gif",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "call",
+      "title": "Call",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "call",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "video-call",
+      "title": "Video Call",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "video call",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "call-incoming",
+      "title": "Call Incoming",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "call incoming",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "call-outgoing",
+      "title": "Call Outgoing",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "call outgoing",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "call-missed",
+      "title": "Call Missed",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "call missed",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "voicemail",
+      "title": "Voicemail",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "voicemail",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "contacts",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "read-receipt",
+      "title": "Read Receipt",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "read receipt",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "typing-indicator",
+      "title": "Typing Indicator",
+      "category": "07-messaging-calls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "typing indicator",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "notification",
+      "title": "Notification",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "notification",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "notification-active",
+      "title": "Notification Active",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "notification active",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "bell",
+      "title": "Bell",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "bell",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "like",
+      "title": "Like",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "like",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "love",
+      "title": "Love",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "love",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "comment",
+      "title": "Comment",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "comment",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reply",
+      "title": "Reply",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reply",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reaction",
+      "title": "Reaction",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reaction",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "share-post",
+      "title": "Share Post",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "share post",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "poll",
+      "title": "Poll",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "poll",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "vote",
+      "title": "Vote",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "vote",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "save",
+      "title": "Save",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "save",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "favorite",
+      "title": "Favorite",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "favorite",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "trending",
+      "title": "Trending",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "trending",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "flame",
+      "title": "Flame",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "flame",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "celebration",
+      "title": "Celebration",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "celebration",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "shop",
+      "title": "Shop",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "shop",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "storefront",
+      "title": "Storefront",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "storefront",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "product",
+      "title": "Product",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "product",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "cart",
+      "title": "Cart",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "cart",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "basket",
+      "title": "Basket",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "basket",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "checkout",
+      "title": "Checkout",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "checkout",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "receipt",
+      "title": "Receipt",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "receipt",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "invoice",
+      "title": "Invoice",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "invoice",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "balance",
+      "title": "Balance",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "balance",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "credit-card",
+      "title": "Credit Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "credit card",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "debit-card",
+      "title": "Debit Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "debit card",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "bank-transfer",
+      "title": "Bank Transfer",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "bank transfer",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "payment-success",
+      "title": "Payment Success",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "payment success",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "payment-failed",
+      "title": "Payment Failed",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "payment failed",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "refund",
+      "title": "Refund",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "refund",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "subscription",
+      "title": "Subscription",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "subscription",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tip",
+      "title": "Tip",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tip",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "creator-earnings",
+      "title": "Creator Earnings",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "creator earnings",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "payout",
+      "title": "Payout",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "payout",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "coins",
+      "title": "Coins",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "coins",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "gift-card",
+      "title": "Gift Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "gift card",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "coupon",
+      "title": "Coupon",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "coupon",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "shipping",
+      "title": "Shipping",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "shipping",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tracking",
+      "title": "Tracking",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tracking",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "merchant",
+      "title": "Merchant",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "merchant",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tax",
+      "title": "Tax",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tax",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "course",
+      "title": "Course",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "course",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "lesson",
+      "title": "Lesson",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "lesson",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "classroom",
+      "title": "Classroom",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "classroom",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "live-class",
+      "title": "Live Class",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "live class",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "student",
+      "title": "Student",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "student",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "teacher",
+      "title": "Teacher",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "teacher",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "instructor",
+      "title": "Instructor",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "instructor",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "certificate",
+      "title": "Certificate",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "certificate",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "graduation",
+      "title": "Graduation",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "graduation",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "book",
+      "title": "Book",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "book",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "ebook",
+      "title": "Ebook",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "ebook",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "video-lesson",
+      "title": "Video Lesson",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "video lesson",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "quiz",
+      "title": "Quiz",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "quiz",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "assignment",
+      "title": "Assignment",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "assignment",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "grade",
+      "title": "Grade",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "grade",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "progress",
+      "title": "Progress",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "progress",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "learning-path",
+      "title": "Learning Path",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "learning path",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "course-library",
+      "title": "Course Library",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "course library",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "study-group",
+      "title": "Study Group",
+      "category": "10-academy-learning",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "study group",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "discover",
+      "title": "Discover",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "discover",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "search-filter",
+      "title": "Search Filter",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "search filter",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "sort",
+      "title": "Sort",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "sort",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "location",
+      "title": "Location",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "location",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "map-pin",
+      "title": "Map Pin",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "map pin",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "nearby",
+      "title": "Nearby",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "nearby",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "category",
+      "title": "Category",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "category",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "recommendation",
+      "title": "Recommendation",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "recommendation",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "personalized",
+      "title": "Personalized",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "personalized",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "trending-topic",
+      "title": "Trending Topic",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "trending topic",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "new-content",
+      "title": "New Content",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "new content",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "popular",
+      "title": "Popular",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "popular",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "top-creator",
+      "title": "Top Creator",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "top creator",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "collection",
+      "title": "Collection",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "collection",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "playlist",
+      "title": "Playlist",
+      "category": "11-search-discovery",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "playlist",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "preferences",
+      "title": "Preferences",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "preferences",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "privacy",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "security",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "lock",
+      "title": "Lock",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "lock",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "unlock",
+      "title": "Unlock",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "unlock",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "two-factor",
+      "title": "Two Factor",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "two factor",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "passkey",
+      "title": "Passkey",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "passkey",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "password",
+      "title": "Password",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "password",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "fingerprint",
+      "title": "Fingerprint",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "fingerprint",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "face-id",
+      "title": "Face Id",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "face id",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "visibility",
+      "title": "Visibility",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "visibility",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "hidden",
+      "title": "Hidden",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "hidden",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "blocked",
+      "title": "Blocked",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "blocked",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "permissions",
+      "title": "Permissions",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "permissions",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "devices",
+      "title": "Devices",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "devices",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "sessions",
+      "title": "Sessions",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "sessions",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "data-download",
+      "title": "Data Download",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "data download",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "delete-account",
+      "title": "Delete Account",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "delete account",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "logout",
+      "title": "Logout",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "logout",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "admin-centre",
+      "title": "Admin Centre",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "admin centre",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "admin-dashboard",
+      "title": "Admin Dashboard",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "admin dashboard",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "users-management",
+      "title": "Users Management",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "users management",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "roles",
+      "title": "Roles",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "roles",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "permissions-management",
+      "title": "Permissions Management",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "permissions management",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "moderation",
+      "title": "Moderation",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "moderation",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "content-review",
+      "title": "Content Review",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "content review",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "verification",
+      "title": "Verification",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "verification",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "live-pro",
+      "title": "Live Pro",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "live pro",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reports",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "audit-log",
+      "title": "Audit Log",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "audit log",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "flagged-content",
+      "title": "Flagged Content",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "flagged content",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "suspend",
+      "title": "Suspend",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "suspend",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "ban",
+      "title": "Ban",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "ban",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "restore",
+      "title": "Restore",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "restore",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "approve",
+      "title": "Approve",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "approve",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reject",
+      "title": "Reject",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reject",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "support",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "system-health",
+      "title": "System Health",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "system health",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "feature-flags",
+      "title": "Feature Flags",
+      "category": "13-admin-moderation",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "feature flags",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "mobile-device",
+      "title": "Mobile Device",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "mobile device",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tablet",
+      "title": "Tablet",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tablet",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "desktop",
+      "title": "Desktop",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "desktop",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "tv",
+      "title": "Tv",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "tv",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "headphones",
+      "title": "Headphones",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "headphones",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "speaker",
+      "title": "Speaker",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "speaker",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "bluetooth",
+      "title": "Bluetooth",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "bluetooth",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "usb",
+      "title": "Usb",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "usb",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "wifi",
+      "title": "Wifi",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "wifi",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "ethernet",
+      "title": "Ethernet",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "ethernet",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "cloud",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "sync",
+      "title": "Sync",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "sync",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "connected",
+      "title": "Connected",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "connected",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "disconnected",
+      "title": "Disconnected",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "disconnected",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "battery",
+      "title": "Battery",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "battery",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "cast",
+      "title": "Cast",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "cast",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "airplay",
+      "title": "Airplay",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "airplay",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "download-cloud",
+      "title": "Download Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "download cloud",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "upload-cloud",
+      "title": "Upload Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "upload cloud",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "accessibility",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "screen reader",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "captions",
+      "title": "Captions",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "captions",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "subtitles",
+      "title": "Subtitles",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "subtitles",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "audio-description",
+      "title": "Audio Description",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "audio description",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "contrast",
+      "title": "Contrast",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "contrast",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "text-size",
+      "title": "Text Size",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "text size",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "keyboard-navigation",
+      "title": "Keyboard Navigation",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "keyboard navigation",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "hearing-support",
+      "title": "Hearing Support",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "hearing support",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "reduced-motion",
+      "title": "Reduced Motion",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "reduced motion",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "language",
+      "title": "Language",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "language",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "translation",
+      "title": "Translation",
+      "category": "15-accessibility",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "translation",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "success",
+      "title": "Success",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "success",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "error",
+      "title": "Error",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "error",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "warning",
+      "title": "Warning",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "warning",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "information",
+      "title": "Information",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "information",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "loading",
+      "title": "Loading",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "loading",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "empty-state",
+      "title": "Empty State",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "empty state",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "offline",
+      "title": "Offline",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "offline",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "maintenance",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "syncing",
+      "title": "Syncing",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "syncing",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "alert",
+      "title": "Alert",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "alert",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "support-chat",
+      "title": "Support Chat",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "support chat",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "bug",
+      "title": "Bug",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "bug",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "refresh",
+      "title": "Refresh",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "refresh",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "retry",
+      "title": "Retry",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "retry",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "calendar-error",
+      "title": "Calendar Error",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "calendar error",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "network-error",
+      "title": "Network Error",
+      "category": "16-system-states",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "network error",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "checkbox",
+      "title": "Checkbox",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "checkbox",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "radio",
+      "title": "Radio",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "radio",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "toggle-on",
+      "title": "Toggle On",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "toggle on",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "toggle-off",
+      "title": "Toggle Off",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "toggle off",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "slider",
+      "title": "Slider",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "slider",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "dropdown",
+      "title": "Dropdown",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "dropdown",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "expand",
+      "title": "Expand",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "expand",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "collapse",
+      "title": "Collapse",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "collapse",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "maximize",
+      "title": "Maximize",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "maximize",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "minimize",
+      "title": "Minimize",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "minimize",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "fullscreen",
+      "title": "Fullscreen",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "fullscreen",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "drag",
+      "title": "Drag",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "drag",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "resize",
+      "title": "Resize",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "resize",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "filter-control",
+      "title": "Filter Control",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "filter control",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "close-circle",
+      "title": "Close Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "close circle",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "plus-circle",
+      "title": "Plus Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "plus circle",
+      "provenance": "New library coverage requirement"
+    },
+    {
+      "id": "minus-circle",
+      "title": "Minus Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "formats": [
+        "react-svg"
+      ],
+      "status": "planned",
+      "accessibilityLabel": "minus circle",
+      "provenance": "New library coverage requirement"
+    }
+  ]
+}
