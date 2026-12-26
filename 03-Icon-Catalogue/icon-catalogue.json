@@ -5,8 +5,8 @@
   "renderer": "src/TikoraIcon3D.tsx",
   "viewBox": "0 0 40 40",
   "sourceIconCount": 44,
-  "totalRegistered": 349,
-  "integratedCount": 42,
+  "totalRegistered": 351,
+  "integratedCount": 44,
   "plannedCount": 307,
   "domains": [
     {
@@ -2887,6 +2887,22 @@
       "source": null,
       "status": "planned",
       "accessibleName": "minus circle"
+    },
+    {
+      "id": "help",
+      "title": "Help",
+      "category": "16-system-states",
+      "source": "src/TikoraIcon3D.tsx",
+      "status": "integrated",
+      "accessibleName": "Help"
+    },
+    {
+      "id": "star",
+      "title": "Achievement",
+      "category": "04-live-streaming",
+      "source": "src/TikoraIcon3D.tsx",
+      "status": "integrated",
+      "accessibleName": "Achievement"
     }
   ]
 }
