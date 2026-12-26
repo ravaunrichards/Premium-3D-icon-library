@@ -7,7 +7,7 @@
   "sourceIconCount": 44,
   "totalRegistered": 350,
   "integratedCount": 44,
-  "plannedCount": 306,
+  "plannedCount": 278,
   "domains": [
     {
       "id": "01-brand-navigation",
@@ -164,112 +164,112 @@
       "id": "explore",
       "title": "Explore",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/explore.svg",
+      "status": "artwork-created",
       "accessibleName": "explore"
     },
     {
       "id": "menu",
       "title": "Menu",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/menu.svg",
+      "status": "artwork-created",
       "accessibleName": "menu"
     },
     {
       "id": "back",
       "title": "Back",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/back.svg",
+      "status": "artwork-created",
       "accessibleName": "back"
     },
     {
       "id": "forward",
       "title": "Forward",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/forward.svg",
+      "status": "artwork-created",
       "accessibleName": "forward"
     },
     {
       "id": "close",
       "title": "Close",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/close.svg",
+      "status": "artwork-created",
       "accessibleName": "close"
     },
     {
       "id": "add",
       "title": "Add",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/add.svg",
+      "status": "artwork-created",
       "accessibleName": "add"
     },
     {
       "id": "remove",
       "title": "Remove",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/remove.svg",
+      "status": "artwork-created",
       "accessibleName": "remove"
     },
     {
       "id": "edit",
       "title": "Edit",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/edit.svg",
+      "status": "artwork-created",
       "accessibleName": "edit"
     },
     {
       "id": "copy-link",
       "title": "Copy Link",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/copy-link.svg",
+      "status": "artwork-created",
       "accessibleName": "copy link"
     },
     {
       "id": "external-link",
       "title": "External Link",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/external-link.svg",
+      "status": "artwork-created",
       "accessibleName": "external link"
     },
     {
       "id": "dashboard",
       "title": "Dashboard",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/dashboard.svg",
+      "status": "artwork-created",
       "accessibleName": "dashboard"
     },
     {
       "id": "menu-grid",
       "title": "Menu Grid",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/menu-grid.svg",
+      "status": "artwork-created",
       "accessibleName": "menu grid"
     },
     {
       "id": "compass",
       "title": "Compass",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/compass.svg",
+      "status": "artwork-created",
       "accessibleName": "compass"
     },
     {
       "id": "history",
       "title": "History",
       "category": "01-brand-navigation",
-      "source": null,
-      "status": "planned",
+      "source": "icons/01-brand-navigation/history.svg",
+      "status": "artwork-created",
       "accessibleName": "history"
     },
     {
@@ -300,112 +300,112 @@
       "id": "profile-edit",
       "title": "Profile Edit",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/profile-edit.svg",
+      "status": "artwork-created",
       "accessibleName": "profile edit"
     },
     {
       "id": "profile-verified",
       "title": "Profile Verified",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/profile-verified.svg",
+      "status": "artwork-created",
       "accessibleName": "profile verified"
     },
     {
       "id": "profile-private",
       "title": "Profile Private",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/profile-private.svg",
+      "status": "artwork-created",
       "accessibleName": "profile private"
     },
     {
       "id": "profile-public",
       "title": "Profile Public",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/profile-public.svg",
+      "status": "artwork-created",
       "accessibleName": "profile public"
     },
     {
       "id": "following",
       "title": "Following",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/following.svg",
+      "status": "artwork-created",
       "accessibleName": "following"
     },
     {
       "id": "followers",
       "title": "Followers",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/followers.svg",
+      "status": "artwork-created",
       "accessibleName": "followers"
     },
     {
       "id": "subscribers",
       "title": "Subscribers",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/subscribers.svg",
+      "status": "artwork-created",
       "accessibleName": "subscribers"
     },
     {
       "id": "likes",
       "title": "Likes",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/likes.svg",
+      "status": "artwork-created",
       "accessibleName": "likes"
     },
     {
       "id": "mutual-friends",
       "title": "Mutual Friends",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/mutual-friends.svg",
+      "status": "artwork-created",
       "accessibleName": "mutual friends"
     },
     {
       "id": "block-user",
       "title": "Block User",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/block-user.svg",
+      "status": "artwork-created",
       "accessibleName": "block user"
     },
     {
       "id": "report-user",
       "title": "Report User",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/report-user.svg",
+      "status": "artwork-created",
       "accessibleName": "report user"
     },
     {
       "id": "invite-friend",
       "title": "Invite Friend",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/invite-friend.svg",
+      "status": "artwork-created",
       "accessibleName": "invite friend"
     },
     {
       "id": "creator-profile",
       "title": "Creator Profile",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/creator-profile.svg",
+      "status": "artwork-created",
       "accessibleName": "creator profile"
     },
     {
       "id": "account-switch",
       "title": "Account Switch",
       "category": "02-profile-social",
-      "source": null,
-      "status": "planned",
+      "source": "icons/02-profile-social/account-switch.svg",
+      "status": "artwork-created",
       "accessibleName": "account switch"
     },
     {
@@ -2896,5 +2896,6 @@
       "status": "integrated",
       "accessibleName": "Achievement"
     }
-  ]
+  ],
+  "artworkCreatedCount": 28
 }
