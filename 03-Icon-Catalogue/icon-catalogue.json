@@ -7,7 +7,7 @@
   "sourceIconCount": 44,
   "totalRegistered": 350,
   "integratedCount": 44,
-  "plannedCount": 278,
+  "plannedCount": 256,
   "domains": [
     {
       "id": "01-brand-navigation",
@@ -460,176 +460,176 @@
       "id": "post",
       "title": "Post",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/post.svg",
+      "status": "artwork-created",
       "accessibleName": "post"
     },
     {
       "id": "photo",
       "title": "Photo",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/photo.svg",
+      "status": "artwork-created",
       "accessibleName": "photo"
     },
     {
       "id": "gallery",
       "title": "Gallery",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/gallery.svg",
+      "status": "artwork-created",
       "accessibleName": "gallery"
     },
     {
       "id": "story",
       "title": "Story",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/story.svg",
+      "status": "artwork-created",
       "accessibleName": "story"
     },
     {
       "id": "story-view",
       "title": "Story View",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/story-view.svg",
+      "status": "artwork-created",
       "accessibleName": "story view"
     },
     {
       "id": "reel",
       "title": "Reel",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/reel.svg",
+      "status": "artwork-created",
       "accessibleName": "reel"
     },
     {
       "id": "short-video",
       "title": "Short Video",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/short-video.svg",
+      "status": "artwork-created",
       "accessibleName": "short video"
     },
     {
       "id": "caption",
       "title": "Caption",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/caption.svg",
+      "status": "artwork-created",
       "accessibleName": "caption"
     },
     {
       "id": "hashtag",
       "title": "Hashtag",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/hashtag.svg",
+      "status": "artwork-created",
       "accessibleName": "hashtag"
     },
     {
       "id": "mention",
       "title": "Mention",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/mention.svg",
+      "status": "artwork-created",
       "accessibleName": "mention"
     },
     {
       "id": "tag",
       "title": "Tag",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/tag.svg",
+      "status": "artwork-created",
       "accessibleName": "tag"
     },
     {
       "id": "music",
       "title": "Music",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/music.svg",
+      "status": "artwork-created",
       "accessibleName": "music"
     },
     {
       "id": "sound",
       "title": "Sound",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/sound.svg",
+      "status": "artwork-created",
       "accessibleName": "sound"
     },
     {
       "id": "filter",
       "title": "Filter",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/filter.svg",
+      "status": "artwork-created",
       "accessibleName": "filter"
     },
     {
       "id": "effects",
       "title": "Effects",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/effects.svg",
+      "status": "artwork-created",
       "accessibleName": "effects"
     },
     {
       "id": "crop",
       "title": "Crop",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/crop.svg",
+      "status": "artwork-created",
       "accessibleName": "crop"
     },
     {
       "id": "trim",
       "title": "Trim",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/trim.svg",
+      "status": "artwork-created",
       "accessibleName": "trim"
     },
     {
       "id": "rotate",
       "title": "Rotate",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/rotate.svg",
+      "status": "artwork-created",
       "accessibleName": "rotate"
     },
     {
       "id": "download",
       "title": "Download",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/download.svg",
+      "status": "artwork-created",
       "accessibleName": "download"
     },
     {
       "id": "upload",
       "title": "Upload",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/upload.svg",
+      "status": "artwork-created",
       "accessibleName": "upload"
     },
     {
       "id": "media-library",
       "title": "Media Library",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/media-library.svg",
+      "status": "artwork-created",
       "accessibleName": "media library"
     },
     {
       "id": "recording",
       "title": "Recording",
       "category": "03-posts-stories-media",
-      "source": null,
-      "status": "planned",
+      "source": "icons/03-posts-stories-media/recording.svg",
+      "status": "artwork-created",
       "accessibleName": "recording"
     },
     {
@@ -2897,5 +2897,5 @@
       "accessibleName": "Achievement"
     }
   ],
-  "artworkCreatedCount": 28
+  "artworkCreatedCount": 50
 }
