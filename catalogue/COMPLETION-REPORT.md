@@ -1,10 +1,11 @@
 # Icon Library Coverage Report
 
-The catalogue currently registers **350 unique icon IDs across 17 product domains**.
+The catalogue registers **350 unique icon IDs across 17 product domains**.
 
-- **44 integrated:** exact icon artwork already present in the production TIKORA renderer and preserved in this repository.
-- **306 planned:** catalogue requirements without dedicated source artwork yet.
+- **44 integrated:** original production icon artwork retained in the TIKORA renderer.
+- **28 artwork-created:** individual, accessible SVG assets added alongside the originals, using the same graphite/champagne-gold gradients and dimensional shadow treatment.
+- **278 planned:** catalogue requirements still awaiting dedicated source artwork.
 
-The original renderer contains 44 icon names. The catalogue includes a wider product-wide inventory so that no requested area is omitted from tracking. Planned entries are explicitly outstanding; they are not represented as completed icons.
+The original TIKORA logo and the original 44 production 3D icons are not being redesigned or replaced. Automated integrity tests lock the original renderer and stylesheet to their verified source Git blob hashes. The new artwork is stored in separate category folders and is not allowed to overwrite production assets.
 
-A library release must not claim full completion until every planned entry has its own source artwork in the exact TIKORA style, passes visual and technical QA, and has all required exports and integration checks.
+Artwork-created does not mean production-integrated. Each new asset still requires visual review, export checks, and explicit integration approval before it can be marked integrated. The library must not be described as complete while planned entries or QA remain outstanding.
