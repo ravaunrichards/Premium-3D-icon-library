@@ -24,3 +24,19 @@ Use lowercase kebab-case IDs, e.g. `profile-followers`, `live-microphone`, `game
 
 ## Accessibility
 Functional icons need accessible names. Decorative icons should be hidden from assistive technology when adjacent text already conveys meaning. Never rely on color alone to convey state.
+
+
+## Premium 3D Finish Gate
+
+All newly commissioned icons must be visibly dimensional at their intended interface size and must be evaluated beside the canonical TIKORA production renderer before approval. The original renderer and brand assets are immutable references, not redesign targets.
+
+- **Material:** graphite/near-black primary bodies with controlled champagne-gold metallic accents. Never replace the TIKORA material language with generic flat, neon, or multicolour icon styling.
+- **Depth:** use deliberate silhouette thickness, dimensional extrusion, bevel-like edge treatment and layered shading. A gradient fill alone does not qualify as premium 3D artwork.
+- **Lighting:** keep highlights directional and restrained; use soft contact shadows and avoid muddy halos or excessive glow.
+- **Geometry:** keep silhouettes recognizable at 40×40, with consistent optical weight, alignment, corner treatment and negative space across a family.
+- **Craft:** every icon needs a purpose-built silhouette. Do not reuse one generic symbol across unrelated features or add decorative detail that harms legibility.
+- **Accessibility:** include a meaningful title and description, retain a clean 40×40 viewBox, and ensure shapes remain legible at small sizes.
+- **Protection:** new files are additive. Never overwrite the original logo, production renderer, original SVGs, or existing icon references. Any proposed integration is separate and requires explicit approval.
+- **QA:** compare new work side by side with canonical TIKORA icons at 16, 24, 32 and 40 px; inspect on dark and light surfaces; validate SVG parsing, bounds, contrast, rendering and reduced-motion behavior where relevant. Catalogue status must distinguish artwork-created from integrated.
+
+A technically valid SVG is not automatically approved. Premium visual review is a release gate, not an optional polish step.
