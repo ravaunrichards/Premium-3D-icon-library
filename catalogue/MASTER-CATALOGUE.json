@@ -5,9 +5,9 @@
   "renderer": "src/TikoraIcon3D.tsx",
   "viewBox": "0 0 40 40",
   "sourceIconCount": 44,
-  "totalRegistered": 351,
+  "totalRegistered": 350,
   "integratedCount": 44,
-  "plannedCount": 307,
+  "plannedCount": 306,
   "domains": [
     {
       "id": "01-brand-navigation",
@@ -1439,14 +1439,6 @@
       "source": null,
       "status": "planned",
       "accessibleName": "reply"
-    },
-    {
-      "id": "reaction",
-      "title": "Reaction",
-      "category": "08-notifications-engagement",
-      "source": null,
-      "status": "planned",
-      "accessibleName": "reaction"
     },
     {
       "id": "share-post",
