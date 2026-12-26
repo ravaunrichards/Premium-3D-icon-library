@@ -1,0 +1,13 @@
+{
+  "name": "@tikora/premium-3d-icon-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate:catalogue": "node scripts/validate-catalogue.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
