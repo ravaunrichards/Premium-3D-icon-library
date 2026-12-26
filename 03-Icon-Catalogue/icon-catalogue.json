@@ -1,479 +1,2556 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "library": "TIKORA Premium 3D Icon Library",
-  "brand": "TIKORA",
-  "sourceOfTruth": "01-Brand-System/TIKORA-Visual-Language.md",
-  "statusDefinitions": [
-    "planned",
-    "draft",
-    "review",
-    "approved",
-    "exported",
-    "integrated"
-  ],
+  "visualSource": "ravaunrichards/Tikora/src/TikoraIcon3D.tsx",
+  "renderer": "src/TikoraIcon3D.tsx",
+  "viewBox": "0 0 40 40",
+  "sourceIconCount": 44,
+  "totalRegistered": 307,
+  "integratedCount": 0,
+  "plannedCount": 307,
   "domains": [
     {
       "id": "01-brand-navigation",
       "title": "Brand & Navigation",
-      "folder": "04-Icons/01-Brand-Navigation",
-      "coverage": [
-        "brand-mark",
-        "home",
-        "explore",
-        "search",
-        "menu",
-        "back",
-        "forward",
-        "close",
-        "more",
-        "add",
-        "remove",
-        "edit",
-        "share",
-        "copy-link",
-        "external-link",
-        "dashboard",
-        "menu-grid",
-        "compass",
-        "bookmark",
-        "history"
-      ]
+      "path": "icons/01-brand-navigation"
     },
     {
       "id": "02-profile-social",
       "title": "Profiles & Social Relationships",
-      "folder": "04-Icons/02-Profile-Social",
-      "coverage": [
-        "profile",
-        "profile-edit",
-        "profile-verified",
-        "profile-private",
-        "profile-public",
-        "following",
-        "followers",
-        "friends",
-        "subscribers",
-        "likes",
-        "mutual-friends",
-        "block-user",
-        "report-user",
-        "invite-friend",
-        "creator-profile",
-        "account-switch"
-      ]
+      "path": "icons/02-profile-social"
     },
     {
       "id": "03-posts-stories-media",
       "title": "Posts, Stories & Media",
-      "folder": "04-Icons/03-Posts-Stories-Media",
-      "coverage": [
-        "post",
-        "photo",
-        "video",
-        "gallery",
-        "camera",
-        "story",
-        "story-view",
-        "reel",
-        "short-video",
-        "caption",
-        "hashtag",
-        "mention",
-        "tag",
-        "music",
-        "sound",
-        "filter",
-        "effects",
-        "crop",
-        "trim",
-        "rotate",
-        "download",
-        "upload",
-        "media-library",
-        "recording"
-      ]
+      "path": "icons/03-posts-stories-media"
     },
     {
       "id": "04-live-streaming",
       "title": "Live Streaming & Creator Studio",
-      "folder": "04-Icons/04-Live-Streaming",
-      "coverage": [
-        "go-live",
-        "end-live",
-        "live-badge",
-        "live-viewers",
-        "live-chat",
-        "microphone",
-        "microphone-muted",
-        "camera-on",
-        "camera-off",
-        "screen-share",
-        "guest-invite",
-        "cohost",
-        "moderator",
-        "stream-quality",
-        "broadcast",
-        "record-live",
-        "replay",
-        "gift",
-        "reaction",
-        "battle",
-        "match-power-ups",
-        "creator-studio",
-        "analytics",
-        "stream-settings"
-      ]
+      "path": "icons/04-live-streaming"
     },
     {
       "id": "05-gamewave",
       "title": "GameWave",
-      "folder": "04-Icons/05-GameWave",
-      "coverage": [
-        "gamewave",
-        "game-library",
-        "game-controller",
-        "controller-connect",
-        "controller-disconnect",
-        "keyboard",
-        "mouse",
-        "joystick",
-        "game-capture",
-        "game-window",
-        "game-audio",
-        "voice-chat",
-        "multiplayer",
-        "spectator",
-        "game-invite",
-        "player-slot",
-        "tournament",
-        "leaderboard",
-        "achievement",
-        "game-recording",
-        "game-replay",
-        "vr-device"
-      ]
+      "path": "icons/05-gamewave"
     },
     {
       "id": "06-meetwave",
       "title": "MeetWave",
-      "folder": "04-Icons/06-MeetWave",
-      "coverage": [
-        "meetwave",
-        "meeting-create",
-        "meeting-join",
-        "meeting-schedule",
-        "meeting-room",
-        "participant",
-        "participants",
-        "raise-hand",
-        "meeting-mute",
-        "meeting-camera",
-        "meeting-share-screen",
-        "meeting-chat",
-        "meeting-record",
-        "meeting-layout",
-        "meeting-grid",
-        "meeting-fullscreen",
-        "meeting-lock",
-        "meeting-leave",
-        "meeting-end",
-        "calendar"
-      ]
+      "path": "icons/06-meetwave"
     },
     {
       "id": "07-messaging-calls",
       "title": "Messaging & Calls",
-      "folder": "04-Icons/07-Messaging-Calls",
-      "coverage": [
-        "message",
-        "inbox",
-        "send-message",
-        "direct-message",
-        "group-chat",
-        "voice-message",
-        "attachment",
-        "emoji",
-        "sticker",
-        "gif",
-        "call",
-        "video-call",
-        "call-incoming",
-        "call-outgoing",
-        "call-missed",
-        "voicemail",
-        "contacts",
-        "read-receipt",
-        "typing-indicator"
-      ]
+      "path": "icons/07-messaging-calls"
     },
     {
       "id": "08-notifications-engagement",
       "title": "Notifications & Engagement",
-      "folder": "04-Icons/08-Notifications-Engagement",
-      "coverage": [
-        "notification",
-        "notification-active",
-        "bell",
-        "like",
-        "love",
-        "comment",
-        "reply",
-        "repost",
-        "reaction",
-        "share-post",
-        "poll",
-        "vote",
-        "pin",
-        "save",
-        "favorite",
-        "trending",
-        "flame",
-        "celebration"
-      ]
+      "path": "icons/08-notifications-engagement"
     },
     {
       "id": "09-commerce-payments-wallet",
       "title": "Commerce, Payments & Wallet",
-      "folder": "04-Icons/09-Commerce-Payments-Wallet",
-      "coverage": [
-        "shop",
-        "storefront",
-        "product",
-        "cart",
-        "basket",
-        "checkout",
-        "receipt",
-        "invoice",
-        "wallet",
-        "balance",
-        "credit-card",
-        "debit-card",
-        "bank-transfer",
-        "payment-success",
-        "payment-failed",
-        "refund",
-        "subscription",
-        "tip",
-        "creator-earnings",
-        "payout",
-        "coins",
-        "gift-card",
-        "coupon",
-        "shipping",
-        "tracking",
-        "merchant",
-        "tax"
-      ]
+      "path": "icons/09-commerce-payments-wallet"
     },
     {
       "id": "10-academy-learning",
       "title": "Tikora Academy & Learning",
-      "folder": "04-Icons/10-Academy-Learning",
-      "coverage": [
-        "academy",
-        "course",
-        "lesson",
-        "classroom",
-        "live-class",
-        "student",
-        "teacher",
-        "instructor",
-        "certificate",
-        "graduation",
-        "book",
-        "ebook",
-        "video-lesson",
-        "quiz",
-        "assignment",
-        "grade",
-        "progress",
-        "learning-path",
-        "course-library",
-        "study-group"
-      ]
+      "path": "icons/10-academy-learning"
     },
     {
       "id": "11-search-discovery",
       "title": "Search & Discovery",
-      "folder": "04-Icons/11-Search-Discovery",
-      "coverage": [
-        "discover",
-        "search-filter",
-        "sort",
-        "location",
-        "map-pin",
-        "nearby",
-        "category",
-        "recommendation",
-        "personalized",
-        "trending-topic",
-        "new-content",
-        "popular",
-        "top-creator",
-        "collection",
-        "playlist"
-      ]
+      "path": "icons/11-search-discovery"
     },
     {
       "id": "12-settings-privacy-security",
       "title": "Settings, Privacy & Security",
-      "folder": "04-Icons/12-Settings-Privacy-Security",
-      "coverage": [
-        "settings",
-        "preferences",
-        "privacy",
-        "security",
-        "lock",
-        "unlock",
-        "shield",
-        "two-factor",
-        "passkey",
-        "password",
-        "fingerprint",
-        "face-id",
-        "visibility",
-        "hidden",
-        "blocked",
-        "permissions",
-        "devices",
-        "sessions",
-        "data-download",
-        "delete-account",
-        "logout"
-      ]
+      "path": "icons/12-settings-privacy-security"
     },
     {
       "id": "13-admin-moderation",
       "title": "Administration & Moderation",
-      "folder": "04-Icons/13-Admin-Moderation",
-      "coverage": [
-        "admin-centre",
-        "admin-dashboard",
-        "users-management",
-        "roles",
-        "permissions-management",
-        "moderation",
-        "content-review",
-        "verification",
-        "live-pro",
-        "reports",
-        "audit-log",
-        "flagged-content",
-        "suspend",
-        "ban",
-        "restore",
-        "approve",
-        "reject",
-        "support",
-        "system-health",
-        "feature-flags"
-      ]
+      "path": "icons/13-admin-moderation"
     },
     {
       "id": "14-devices-connectivity",
       "title": "Devices & Connectivity",
-      "folder": "04-Icons/14-Devices-Connectivity",
-      "coverage": [
-        "mobile-device",
-        "tablet",
-        "desktop",
-        "tv",
-        "headphones",
-        "speaker",
-        "bluetooth",
-        "usb",
-        "wifi",
-        "ethernet",
-        "cloud",
-        "sync",
-        "connected",
-        "disconnected",
-        "battery",
-        "cast",
-        "airplay",
-        "download-cloud",
-        "upload-cloud"
-      ]
+      "path": "icons/14-devices-connectivity"
     },
     {
       "id": "15-accessibility",
       "title": "Accessibility",
-      "folder": "04-Icons/15-Accessibility",
-      "coverage": [
-        "accessibility",
-        "screen-reader",
-        "captions",
-        "subtitles",
-        "audio-description",
-        "contrast",
-        "text-size",
-        "keyboard-navigation",
-        "hearing-support",
-        "reduced-motion",
-        "language",
-        "translation"
-      ]
+      "path": "icons/15-accessibility"
     },
     {
       "id": "16-system-states",
       "title": "System States & Feedback",
-      "folder": "04-Icons/16-System-States",
-      "coverage": [
-        "success",
-        "error",
-        "warning",
-        "information",
-        "loading",
-        "empty-state",
-        "offline",
-        "maintenance",
-        "syncing",
-        "check",
-        "alert",
-        "help",
-        "support-chat",
-        "bug",
-        "refresh",
-        "retry",
-        "calendar-error",
-        "network-error"
-      ]
+      "path": "icons/16-system-states"
     },
     {
       "id": "17-interface-controls",
       "title": "Interface Controls",
-      "folder": "04-Icons/17-Interface-Controls",
-      "coverage": [
-        "checkbox",
-        "radio",
-        "toggle-on",
-        "toggle-off",
-        "slider",
-        "dropdown",
-        "expand",
-        "collapse",
-        "maximize",
-        "minimize",
-        "fullscreen",
-        "drag",
-        "resize",
-        "filter-control",
-        "close-circle",
-        "plus-circle",
-        "minus-circle"
-      ]
+      "path": "icons/17-interface-controls"
     }
   ],
-  "qualityChecklist": [
-    "TIKORA brand styling verified",
-    "optical alignment and silhouette checked",
-    "consistent depth, bevel and lighting",
-    "light and dark backgrounds reviewed",
-    "SVG validates",
-    "raster exports generated where required",
-    "accessible label supplied",
-    "catalogue metadata complete",
-    "visual QA approved",
-    "integration smoke test passed"
+  "icons": [
+    {
+      "id": "brand-mark",
+      "title": "Brand Mark",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "brand mark"
+    },
+    {
+      "id": "explore",
+      "title": "Explore",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "explore"
+    },
+    {
+      "id": "menu",
+      "title": "Menu",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "menu"
+    },
+    {
+      "id": "back",
+      "title": "Back",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "back"
+    },
+    {
+      "id": "forward",
+      "title": "Forward",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "forward"
+    },
+    {
+      "id": "close",
+      "title": "Close",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "close"
+    },
+    {
+      "id": "add",
+      "title": "Add",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "add"
+    },
+    {
+      "id": "remove",
+      "title": "Remove",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "remove"
+    },
+    {
+      "id": "edit",
+      "title": "Edit",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "edit"
+    },
+    {
+      "id": "copy-link",
+      "title": "Copy Link",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "copy link"
+    },
+    {
+      "id": "external-link",
+      "title": "External Link",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "external link"
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "dashboard"
+    },
+    {
+      "id": "menu-grid",
+      "title": "Menu Grid",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "menu grid"
+    },
+    {
+      "id": "compass",
+      "title": "Compass",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "compass"
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "category": "01-brand-navigation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "history"
+    },
+    {
+      "id": "profile-edit",
+      "title": "Profile Edit",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "profile edit"
+    },
+    {
+      "id": "profile-verified",
+      "title": "Profile Verified",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "profile verified"
+    },
+    {
+      "id": "profile-private",
+      "title": "Profile Private",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "profile private"
+    },
+    {
+      "id": "profile-public",
+      "title": "Profile Public",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "profile public"
+    },
+    {
+      "id": "following",
+      "title": "Following",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "following"
+    },
+    {
+      "id": "followers",
+      "title": "Followers",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "followers"
+    },
+    {
+      "id": "subscribers",
+      "title": "Subscribers",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "subscribers"
+    },
+    {
+      "id": "likes",
+      "title": "Likes",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "likes"
+    },
+    {
+      "id": "mutual-friends",
+      "title": "Mutual Friends",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "mutual friends"
+    },
+    {
+      "id": "block-user",
+      "title": "Block User",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "block user"
+    },
+    {
+      "id": "report-user",
+      "title": "Report User",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "report user"
+    },
+    {
+      "id": "invite-friend",
+      "title": "Invite Friend",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "invite friend"
+    },
+    {
+      "id": "creator-profile",
+      "title": "Creator Profile",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "creator profile"
+    },
+    {
+      "id": "account-switch",
+      "title": "Account Switch",
+      "category": "02-profile-social",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "account switch"
+    },
+    {
+      "id": "post",
+      "title": "Post",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "post"
+    },
+    {
+      "id": "photo",
+      "title": "Photo",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "photo"
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "gallery"
+    },
+    {
+      "id": "story",
+      "title": "Story",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "story"
+    },
+    {
+      "id": "story-view",
+      "title": "Story View",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "story view"
+    },
+    {
+      "id": "reel",
+      "title": "Reel",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reel"
+    },
+    {
+      "id": "short-video",
+      "title": "Short Video",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "short video"
+    },
+    {
+      "id": "caption",
+      "title": "Caption",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "caption"
+    },
+    {
+      "id": "hashtag",
+      "title": "Hashtag",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "hashtag"
+    },
+    {
+      "id": "mention",
+      "title": "Mention",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "mention"
+    },
+    {
+      "id": "tag",
+      "title": "Tag",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tag"
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "music"
+    },
+    {
+      "id": "sound",
+      "title": "Sound",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "sound"
+    },
+    {
+      "id": "filter",
+      "title": "Filter",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "filter"
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "effects"
+    },
+    {
+      "id": "crop",
+      "title": "Crop",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "crop"
+    },
+    {
+      "id": "trim",
+      "title": "Trim",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "trim"
+    },
+    {
+      "id": "rotate",
+      "title": "Rotate",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "rotate"
+    },
+    {
+      "id": "download",
+      "title": "Download",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "download"
+    },
+    {
+      "id": "upload",
+      "title": "Upload",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "upload"
+    },
+    {
+      "id": "media-library",
+      "title": "Media Library",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "media library"
+    },
+    {
+      "id": "recording",
+      "title": "Recording",
+      "category": "03-posts-stories-media",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "recording"
+    },
+    {
+      "id": "go-live",
+      "title": "Go Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "go live"
+    },
+    {
+      "id": "end-live",
+      "title": "End Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "end live"
+    },
+    {
+      "id": "live-badge",
+      "title": "Live Badge",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "live badge"
+    },
+    {
+      "id": "live-viewers",
+      "title": "Live Viewers",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "live viewers"
+    },
+    {
+      "id": "live-chat",
+      "title": "Live Chat",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "live chat"
+    },
+    {
+      "id": "microphone-muted",
+      "title": "Microphone Muted",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "microphone muted"
+    },
+    {
+      "id": "camera-on",
+      "title": "Camera On",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "camera on"
+    },
+    {
+      "id": "camera-off",
+      "title": "Camera Off",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "camera off"
+    },
+    {
+      "id": "screen-share",
+      "title": "Screen Share",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "screen share"
+    },
+    {
+      "id": "guest-invite",
+      "title": "Guest Invite",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "guest invite"
+    },
+    {
+      "id": "cohost",
+      "title": "Cohost",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "cohost"
+    },
+    {
+      "id": "moderator",
+      "title": "Moderator",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "moderator"
+    },
+    {
+      "id": "stream-quality",
+      "title": "Stream Quality",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "stream quality"
+    },
+    {
+      "id": "broadcast",
+      "title": "Broadcast",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "broadcast"
+    },
+    {
+      "id": "record-live",
+      "title": "Record Live",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "record live"
+    },
+    {
+      "id": "replay",
+      "title": "Replay",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "replay"
+    },
+    {
+      "id": "reaction",
+      "title": "Reaction",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reaction"
+    },
+    {
+      "id": "battle",
+      "title": "Battle",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "battle"
+    },
+    {
+      "id": "match-power-ups",
+      "title": "Match Power Ups",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "match power ups"
+    },
+    {
+      "id": "stream-settings",
+      "title": "Stream Settings",
+      "category": "04-live-streaming",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "stream settings"
+    },
+    {
+      "id": "gamewave",
+      "title": "Gamewave",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "gamewave"
+    },
+    {
+      "id": "game-library",
+      "title": "Game Library",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game library"
+    },
+    {
+      "id": "game-controller",
+      "title": "Game Controller",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game controller"
+    },
+    {
+      "id": "controller-connect",
+      "title": "Controller Connect",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "controller connect"
+    },
+    {
+      "id": "controller-disconnect",
+      "title": "Controller Disconnect",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "controller disconnect"
+    },
+    {
+      "id": "keyboard",
+      "title": "Keyboard",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "keyboard"
+    },
+    {
+      "id": "mouse",
+      "title": "Mouse",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "mouse"
+    },
+    {
+      "id": "joystick",
+      "title": "Joystick",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "joystick"
+    },
+    {
+      "id": "game-capture",
+      "title": "Game Capture",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game capture"
+    },
+    {
+      "id": "game-window",
+      "title": "Game Window",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game window"
+    },
+    {
+      "id": "game-audio",
+      "title": "Game Audio",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game audio"
+    },
+    {
+      "id": "voice-chat",
+      "title": "Voice Chat",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "voice chat"
+    },
+    {
+      "id": "multiplayer",
+      "title": "Multiplayer",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "multiplayer"
+    },
+    {
+      "id": "spectator",
+      "title": "Spectator",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "spectator"
+    },
+    {
+      "id": "game-invite",
+      "title": "Game Invite",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game invite"
+    },
+    {
+      "id": "player-slot",
+      "title": "Player Slot",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "player slot"
+    },
+    {
+      "id": "tournament",
+      "title": "Tournament",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tournament"
+    },
+    {
+      "id": "leaderboard",
+      "title": "Leaderboard",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "leaderboard"
+    },
+    {
+      "id": "achievement",
+      "title": "Achievement",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "achievement"
+    },
+    {
+      "id": "game-recording",
+      "title": "Game Recording",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game recording"
+    },
+    {
+      "id": "game-replay",
+      "title": "Game Replay",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "game replay"
+    },
+    {
+      "id": "vr-device",
+      "title": "Vr Device",
+      "category": "05-gamewave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "vr device"
+    },
+    {
+      "id": "meeting-create",
+      "title": "Meeting Create",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting create"
+    },
+    {
+      "id": "meeting-join",
+      "title": "Meeting Join",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting join"
+    },
+    {
+      "id": "meeting-schedule",
+      "title": "Meeting Schedule",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting schedule"
+    },
+    {
+      "id": "meeting-room",
+      "title": "Meeting Room",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting room"
+    },
+    {
+      "id": "participant",
+      "title": "Participant",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "participant"
+    },
+    {
+      "id": "participants",
+      "title": "Participants",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "participants"
+    },
+    {
+      "id": "raise-hand",
+      "title": "Raise Hand",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "raise hand"
+    },
+    {
+      "id": "meeting-mute",
+      "title": "Meeting Mute",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting mute"
+    },
+    {
+      "id": "meeting-camera",
+      "title": "Meeting Camera",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting camera"
+    },
+    {
+      "id": "meeting-share-screen",
+      "title": "Meeting Share Screen",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting share screen"
+    },
+    {
+      "id": "meeting-chat",
+      "title": "Meeting Chat",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting chat"
+    },
+    {
+      "id": "meeting-record",
+      "title": "Meeting Record",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting record"
+    },
+    {
+      "id": "meeting-layout",
+      "title": "Meeting Layout",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting layout"
+    },
+    {
+      "id": "meeting-grid",
+      "title": "Meeting Grid",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting grid"
+    },
+    {
+      "id": "meeting-fullscreen",
+      "title": "Meeting Fullscreen",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting fullscreen"
+    },
+    {
+      "id": "meeting-lock",
+      "title": "Meeting Lock",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting lock"
+    },
+    {
+      "id": "meeting-leave",
+      "title": "Meeting Leave",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting leave"
+    },
+    {
+      "id": "meeting-end",
+      "title": "Meeting End",
+      "category": "06-meetwave",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "meeting end"
+    },
+    {
+      "id": "message",
+      "title": "Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "message"
+    },
+    {
+      "id": "send-message",
+      "title": "Send Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "send message"
+    },
+    {
+      "id": "direct-message",
+      "title": "Direct Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "direct message"
+    },
+    {
+      "id": "group-chat",
+      "title": "Group Chat",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "group chat"
+    },
+    {
+      "id": "voice-message",
+      "title": "Voice Message",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "voice message"
+    },
+    {
+      "id": "attachment",
+      "title": "Attachment",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "attachment"
+    },
+    {
+      "id": "sticker",
+      "title": "Sticker",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "sticker"
+    },
+    {
+      "id": "gif",
+      "title": "Gif",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "gif"
+    },
+    {
+      "id": "call",
+      "title": "Call",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "call"
+    },
+    {
+      "id": "video-call",
+      "title": "Video Call",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "video call"
+    },
+    {
+      "id": "call-incoming",
+      "title": "Call Incoming",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "call incoming"
+    },
+    {
+      "id": "call-outgoing",
+      "title": "Call Outgoing",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "call outgoing"
+    },
+    {
+      "id": "call-missed",
+      "title": "Call Missed",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "call missed"
+    },
+    {
+      "id": "voicemail",
+      "title": "Voicemail",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "voicemail"
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "contacts"
+    },
+    {
+      "id": "read-receipt",
+      "title": "Read Receipt",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "read receipt"
+    },
+    {
+      "id": "typing-indicator",
+      "title": "Typing Indicator",
+      "category": "07-messaging-calls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "typing indicator"
+    },
+    {
+      "id": "notification",
+      "title": "Notification",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "notification"
+    },
+    {
+      "id": "notification-active",
+      "title": "Notification Active",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "notification active"
+    },
+    {
+      "id": "bell",
+      "title": "Bell",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "bell"
+    },
+    {
+      "id": "like",
+      "title": "Like",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "like"
+    },
+    {
+      "id": "love",
+      "title": "Love",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "love"
+    },
+    {
+      "id": "comment",
+      "title": "Comment",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "comment"
+    },
+    {
+      "id": "reply",
+      "title": "Reply",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reply"
+    },
+    {
+      "id": "reaction",
+      "title": "Reaction",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reaction"
+    },
+    {
+      "id": "share-post",
+      "title": "Share Post",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "share post"
+    },
+    {
+      "id": "poll",
+      "title": "Poll",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "poll"
+    },
+    {
+      "id": "vote",
+      "title": "Vote",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "vote"
+    },
+    {
+      "id": "save",
+      "title": "Save",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "save"
+    },
+    {
+      "id": "favorite",
+      "title": "Favorite",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "favorite"
+    },
+    {
+      "id": "trending",
+      "title": "Trending",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "trending"
+    },
+    {
+      "id": "flame",
+      "title": "Flame",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "flame"
+    },
+    {
+      "id": "celebration",
+      "title": "Celebration",
+      "category": "08-notifications-engagement",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "celebration"
+    },
+    {
+      "id": "shop",
+      "title": "Shop",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "shop"
+    },
+    {
+      "id": "storefront",
+      "title": "Storefront",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "storefront"
+    },
+    {
+      "id": "product",
+      "title": "Product",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "product"
+    },
+    {
+      "id": "cart",
+      "title": "Cart",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "cart"
+    },
+    {
+      "id": "basket",
+      "title": "Basket",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "basket"
+    },
+    {
+      "id": "checkout",
+      "title": "Checkout",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "checkout"
+    },
+    {
+      "id": "receipt",
+      "title": "Receipt",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "receipt"
+    },
+    {
+      "id": "invoice",
+      "title": "Invoice",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "invoice"
+    },
+    {
+      "id": "balance",
+      "title": "Balance",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "balance"
+    },
+    {
+      "id": "credit-card",
+      "title": "Credit Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "credit card"
+    },
+    {
+      "id": "debit-card",
+      "title": "Debit Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "debit card"
+    },
+    {
+      "id": "bank-transfer",
+      "title": "Bank Transfer",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "bank transfer"
+    },
+    {
+      "id": "payment-success",
+      "title": "Payment Success",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "payment success"
+    },
+    {
+      "id": "payment-failed",
+      "title": "Payment Failed",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "payment failed"
+    },
+    {
+      "id": "refund",
+      "title": "Refund",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "refund"
+    },
+    {
+      "id": "subscription",
+      "title": "Subscription",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "subscription"
+    },
+    {
+      "id": "tip",
+      "title": "Tip",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tip"
+    },
+    {
+      "id": "creator-earnings",
+      "title": "Creator Earnings",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "creator earnings"
+    },
+    {
+      "id": "payout",
+      "title": "Payout",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "payout"
+    },
+    {
+      "id": "coins",
+      "title": "Coins",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "coins"
+    },
+    {
+      "id": "gift-card",
+      "title": "Gift Card",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "gift card"
+    },
+    {
+      "id": "coupon",
+      "title": "Coupon",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "coupon"
+    },
+    {
+      "id": "shipping",
+      "title": "Shipping",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "shipping"
+    },
+    {
+      "id": "tracking",
+      "title": "Tracking",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tracking"
+    },
+    {
+      "id": "merchant",
+      "title": "Merchant",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "merchant"
+    },
+    {
+      "id": "tax",
+      "title": "Tax",
+      "category": "09-commerce-payments-wallet",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tax"
+    },
+    {
+      "id": "course",
+      "title": "Course",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "course"
+    },
+    {
+      "id": "lesson",
+      "title": "Lesson",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "lesson"
+    },
+    {
+      "id": "classroom",
+      "title": "Classroom",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "classroom"
+    },
+    {
+      "id": "live-class",
+      "title": "Live Class",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "live class"
+    },
+    {
+      "id": "student",
+      "title": "Student",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "student"
+    },
+    {
+      "id": "teacher",
+      "title": "Teacher",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "teacher"
+    },
+    {
+      "id": "instructor",
+      "title": "Instructor",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "instructor"
+    },
+    {
+      "id": "certificate",
+      "title": "Certificate",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "certificate"
+    },
+    {
+      "id": "graduation",
+      "title": "Graduation",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "graduation"
+    },
+    {
+      "id": "book",
+      "title": "Book",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "book"
+    },
+    {
+      "id": "ebook",
+      "title": "Ebook",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "ebook"
+    },
+    {
+      "id": "video-lesson",
+      "title": "Video Lesson",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "video lesson"
+    },
+    {
+      "id": "quiz",
+      "title": "Quiz",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "quiz"
+    },
+    {
+      "id": "assignment",
+      "title": "Assignment",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "assignment"
+    },
+    {
+      "id": "grade",
+      "title": "Grade",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "grade"
+    },
+    {
+      "id": "progress",
+      "title": "Progress",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "progress"
+    },
+    {
+      "id": "learning-path",
+      "title": "Learning Path",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "learning path"
+    },
+    {
+      "id": "course-library",
+      "title": "Course Library",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "course library"
+    },
+    {
+      "id": "study-group",
+      "title": "Study Group",
+      "category": "10-academy-learning",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "study group"
+    },
+    {
+      "id": "discover",
+      "title": "Discover",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "discover"
+    },
+    {
+      "id": "search-filter",
+      "title": "Search Filter",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "search filter"
+    },
+    {
+      "id": "sort",
+      "title": "Sort",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "sort"
+    },
+    {
+      "id": "location",
+      "title": "Location",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "location"
+    },
+    {
+      "id": "map-pin",
+      "title": "Map Pin",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "map pin"
+    },
+    {
+      "id": "nearby",
+      "title": "Nearby",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "nearby"
+    },
+    {
+      "id": "category",
+      "title": "Category",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "category"
+    },
+    {
+      "id": "recommendation",
+      "title": "Recommendation",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "recommendation"
+    },
+    {
+      "id": "personalized",
+      "title": "Personalized",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "personalized"
+    },
+    {
+      "id": "trending-topic",
+      "title": "Trending Topic",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "trending topic"
+    },
+    {
+      "id": "new-content",
+      "title": "New Content",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "new content"
+    },
+    {
+      "id": "popular",
+      "title": "Popular",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "popular"
+    },
+    {
+      "id": "top-creator",
+      "title": "Top Creator",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "top creator"
+    },
+    {
+      "id": "collection",
+      "title": "Collection",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "collection"
+    },
+    {
+      "id": "playlist",
+      "title": "Playlist",
+      "category": "11-search-discovery",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "playlist"
+    },
+    {
+      "id": "preferences",
+      "title": "Preferences",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "preferences"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "privacy"
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "security"
+    },
+    {
+      "id": "lock",
+      "title": "Lock",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "lock"
+    },
+    {
+      "id": "unlock",
+      "title": "Unlock",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "unlock"
+    },
+    {
+      "id": "two-factor",
+      "title": "Two Factor",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "two factor"
+    },
+    {
+      "id": "passkey",
+      "title": "Passkey",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "passkey"
+    },
+    {
+      "id": "password",
+      "title": "Password",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "password"
+    },
+    {
+      "id": "fingerprint",
+      "title": "Fingerprint",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "fingerprint"
+    },
+    {
+      "id": "face-id",
+      "title": "Face Id",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "face id"
+    },
+    {
+      "id": "visibility",
+      "title": "Visibility",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "visibility"
+    },
+    {
+      "id": "hidden",
+      "title": "Hidden",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "hidden"
+    },
+    {
+      "id": "blocked",
+      "title": "Blocked",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "blocked"
+    },
+    {
+      "id": "permissions",
+      "title": "Permissions",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "permissions"
+    },
+    {
+      "id": "devices",
+      "title": "Devices",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "devices"
+    },
+    {
+      "id": "sessions",
+      "title": "Sessions",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "sessions"
+    },
+    {
+      "id": "data-download",
+      "title": "Data Download",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "data download"
+    },
+    {
+      "id": "delete-account",
+      "title": "Delete Account",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "delete account"
+    },
+    {
+      "id": "logout",
+      "title": "Logout",
+      "category": "12-settings-privacy-security",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "logout"
+    },
+    {
+      "id": "admin-centre",
+      "title": "Admin Centre",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "admin centre"
+    },
+    {
+      "id": "admin-dashboard",
+      "title": "Admin Dashboard",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "admin dashboard"
+    },
+    {
+      "id": "users-management",
+      "title": "Users Management",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "users management"
+    },
+    {
+      "id": "roles",
+      "title": "Roles",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "roles"
+    },
+    {
+      "id": "permissions-management",
+      "title": "Permissions Management",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "permissions management"
+    },
+    {
+      "id": "moderation",
+      "title": "Moderation",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "moderation"
+    },
+    {
+      "id": "content-review",
+      "title": "Content Review",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "content review"
+    },
+    {
+      "id": "verification",
+      "title": "Verification",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "verification"
+    },
+    {
+      "id": "live-pro",
+      "title": "Live Pro",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "live pro"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reports"
+    },
+    {
+      "id": "audit-log",
+      "title": "Audit Log",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "audit log"
+    },
+    {
+      "id": "flagged-content",
+      "title": "Flagged Content",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "flagged content"
+    },
+    {
+      "id": "suspend",
+      "title": "Suspend",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "suspend"
+    },
+    {
+      "id": "ban",
+      "title": "Ban",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "ban"
+    },
+    {
+      "id": "restore",
+      "title": "Restore",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "restore"
+    },
+    {
+      "id": "approve",
+      "title": "Approve",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "approve"
+    },
+    {
+      "id": "reject",
+      "title": "Reject",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reject"
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "support"
+    },
+    {
+      "id": "system-health",
+      "title": "System Health",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "system health"
+    },
+    {
+      "id": "feature-flags",
+      "title": "Feature Flags",
+      "category": "13-admin-moderation",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "feature flags"
+    },
+    {
+      "id": "mobile-device",
+      "title": "Mobile Device",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "mobile device"
+    },
+    {
+      "id": "tablet",
+      "title": "Tablet",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tablet"
+    },
+    {
+      "id": "desktop",
+      "title": "Desktop",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "desktop"
+    },
+    {
+      "id": "tv",
+      "title": "Tv",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "tv"
+    },
+    {
+      "id": "headphones",
+      "title": "Headphones",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "headphones"
+    },
+    {
+      "id": "speaker",
+      "title": "Speaker",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "speaker"
+    },
+    {
+      "id": "bluetooth",
+      "title": "Bluetooth",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "bluetooth"
+    },
+    {
+      "id": "usb",
+      "title": "Usb",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "usb"
+    },
+    {
+      "id": "wifi",
+      "title": "Wifi",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "wifi"
+    },
+    {
+      "id": "ethernet",
+      "title": "Ethernet",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "ethernet"
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "cloud"
+    },
+    {
+      "id": "sync",
+      "title": "Sync",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "sync"
+    },
+    {
+      "id": "connected",
+      "title": "Connected",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "connected"
+    },
+    {
+      "id": "disconnected",
+      "title": "Disconnected",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "disconnected"
+    },
+    {
+      "id": "battery",
+      "title": "Battery",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "battery"
+    },
+    {
+      "id": "cast",
+      "title": "Cast",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "cast"
+    },
+    {
+      "id": "airplay",
+      "title": "Airplay",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "airplay"
+    },
+    {
+      "id": "download-cloud",
+      "title": "Download Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "download cloud"
+    },
+    {
+      "id": "upload-cloud",
+      "title": "Upload Cloud",
+      "category": "14-devices-connectivity",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "upload cloud"
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "accessibility"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "screen reader"
+    },
+    {
+      "id": "captions",
+      "title": "Captions",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "captions"
+    },
+    {
+      "id": "subtitles",
+      "title": "Subtitles",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "subtitles"
+    },
+    {
+      "id": "audio-description",
+      "title": "Audio Description",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "audio description"
+    },
+    {
+      "id": "contrast",
+      "title": "Contrast",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "contrast"
+    },
+    {
+      "id": "text-size",
+      "title": "Text Size",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "text size"
+    },
+    {
+      "id": "keyboard-navigation",
+      "title": "Keyboard Navigation",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "keyboard navigation"
+    },
+    {
+      "id": "hearing-support",
+      "title": "Hearing Support",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "hearing support"
+    },
+    {
+      "id": "reduced-motion",
+      "title": "Reduced Motion",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "reduced motion"
+    },
+    {
+      "id": "language",
+      "title": "Language",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "language"
+    },
+    {
+      "id": "translation",
+      "title": "Translation",
+      "category": "15-accessibility",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "translation"
+    },
+    {
+      "id": "success",
+      "title": "Success",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "success"
+    },
+    {
+      "id": "error",
+      "title": "Error",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "error"
+    },
+    {
+      "id": "warning",
+      "title": "Warning",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "warning"
+    },
+    {
+      "id": "information",
+      "title": "Information",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "information"
+    },
+    {
+      "id": "loading",
+      "title": "Loading",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "loading"
+    },
+    {
+      "id": "empty-state",
+      "title": "Empty State",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "empty state"
+    },
+    {
+      "id": "offline",
+      "title": "Offline",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "offline"
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "maintenance"
+    },
+    {
+      "id": "syncing",
+      "title": "Syncing",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "syncing"
+    },
+    {
+      "id": "alert",
+      "title": "Alert",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "alert"
+    },
+    {
+      "id": "support-chat",
+      "title": "Support Chat",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "support chat"
+    },
+    {
+      "id": "bug",
+      "title": "Bug",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "bug"
+    },
+    {
+      "id": "refresh",
+      "title": "Refresh",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "refresh"
+    },
+    {
+      "id": "retry",
+      "title": "Retry",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "retry"
+    },
+    {
+      "id": "calendar-error",
+      "title": "Calendar Error",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "calendar error"
+    },
+    {
+      "id": "network-error",
+      "title": "Network Error",
+      "category": "16-system-states",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "network error"
+    },
+    {
+      "id": "checkbox",
+      "title": "Checkbox",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "checkbox"
+    },
+    {
+      "id": "radio",
+      "title": "Radio",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "radio"
+    },
+    {
+      "id": "toggle-on",
+      "title": "Toggle On",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "toggle on"
+    },
+    {
+      "id": "toggle-off",
+      "title": "Toggle Off",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "toggle off"
+    },
+    {
+      "id": "slider",
+      "title": "Slider",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "slider"
+    },
+    {
+      "id": "dropdown",
+      "title": "Dropdown",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "dropdown"
+    },
+    {
+      "id": "expand",
+      "title": "Expand",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "expand"
+    },
+    {
+      "id": "collapse",
+      "title": "Collapse",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "collapse"
+    },
+    {
+      "id": "maximize",
+      "title": "Maximize",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "maximize"
+    },
+    {
+      "id": "minimize",
+      "title": "Minimize",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "minimize"
+    },
+    {
+      "id": "fullscreen",
+      "title": "Fullscreen",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "fullscreen"
+    },
+    {
+      "id": "drag",
+      "title": "Drag",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "drag"
+    },
+    {
+      "id": "resize",
+      "title": "Resize",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "resize"
+    },
+    {
+      "id": "filter-control",
+      "title": "Filter Control",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "filter control"
+    },
+    {
+      "id": "close-circle",
+      "title": "Close Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "close circle"
+    },
+    {
+      "id": "plus-circle",
+      "title": "Plus Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "plus circle"
+    },
+    {
+      "id": "minus-circle",
+      "title": "Minus Circle",
+      "category": "17-interface-controls",
+      "source": null,
+      "status": "planned",
+      "accessibleName": "minus circle"
+    }
   ]
 }
