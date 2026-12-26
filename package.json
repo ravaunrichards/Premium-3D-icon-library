@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "validate:catalogue": "node scripts/validate-catalogue.mjs",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "check:3d-icons": "node tests/tikora-icon-source.test.mjs"
   },
   "peerDependencies": {
     "react": ">=18"
