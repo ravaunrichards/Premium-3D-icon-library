@@ -1,33 +1,23 @@
-# TIKORA Visual Language for Premium Icons
+# TIKORA Premium 3D Icon Visual Language
 
-## Identity anchor
-Use the official TIKORA brand kit as the authority for logo geometry, wordmark, gradient stops, spacing, and color reproduction. The logo is not an icon template and must not be altered to create unrelated symbols.
+## Canonical source
+The production TIKORA icon component is the single visual authority: `ravaunrichards/Tikora/src/TikoraIcon3D.tsx`. The library stores an exact copy at `src/TikoraIcon3D.tsx`. Its companion stylesheet is copied to `src/tikora-icon-3d.css`.
 
-## Color roles
-- Primary gradient: cyan → violet → pink.
-- Cyan: active energy, communication, creation, connectivity.
-- Violet: depth, premium surfaces, creator tools.
-- Pink: expressive accents, social activity, highlights.
-- Neutral surfaces: transparent, deep charcoal, or clean white according to the host surface.
-- Status colors: semantic success, warning, danger and information; keep these separate from the signature brand gradient.
+## Exact icon treatment
+- 40×40 SVG coordinate system.
+- Dark graphite and near-black primary bodies.
+- Warm champagne-gold highlights and accents.
+- Layered linear gradients for dimensional front faces and material depth.
+- Soft shadow and subtle grounded contact shadow.
+- Consistent optical weight and rounded geometry.
+- Restrained hover lift, active glow and visible keyboard focus.
+- Reduced-motion preference is respected.
 
-## Material and lighting
-- Main body: softly rounded, high-quality enamel/glass/resin appearance.
-- Depth: layered extrusion or offset sidewall, never a flat emoji treatment.
-- Lighting: consistent upper-left key light, subtle rim light, restrained specular highlight.
-- Shadow: soft ambient occlusion with a short grounded cast shadow.
-- Edge: smooth bevel, consistent radius family, no jagged outlines.
-- Surface: controlled gloss; avoid excessive bloom, glitter, noisy textures or random reflections.
+## Brand system relationship
+The wider application tokens are preserved in `brand/TIKORA-design-system.css`: rose `#ff4d86`, violet `#9c75ff`, cyan `#4ad5df`, gold `#f6c86a`. These are TIKORA brand accents, but the production 3D icon surfaces themselves are primarily graphite/gold. Never replace the source icon materials with a generic cyan/purple/pink icon pack.
 
-## Geometry
-- Use a consistent optical grid and visual mass, not merely identical bounding boxes.
-- Primary app icons use a rounded-square safe area; inline action glyphs use a transparent silhouette.
-- Center each symbol optically and maintain consistent perceived weight.
-- Keep small details legible at 16–24 px; simplify details rather than shrinking them.
+## Logo fidelity
+Use the exact TIKORA logo assets from the user's brand-kit repository. Do not redraw the mark, change its proportions, or create substitute logos.
 
-## Do not
-- Recreate or modify the official logo from memory.
-- Mix unrelated 3D styles, lighting directions, bevel depths or shadow softness.
-- Use emoji as production artwork.
-- Use unlicensed third-party characters, game logos, trademarks or UI assets.
-- bake labels or text into icons unless the icon is specifically a wordmark asset.
+## Consistency rules
+Every new icon must use the same viewBox, lighting direction, gradient/material family, shadow character, optical scale and interaction behavior. A new icon must look like it belongs beside the original 44 icons at the same size. No emoji substitutions, random material styles, or unreviewed color variants.
